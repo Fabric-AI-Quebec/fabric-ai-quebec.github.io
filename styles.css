@@ -126,17 +126,20 @@ section{padding-block:72px;border-top:1px solid var(--line)}
 @media (max-width:600px){.season{grid-template-columns:1fr}}
 
 /* Équipe */
-.team{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.team{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
 .person{border-top:4px solid var(--accent-2);background:var(--surface);border-radius:0 0 14px 14px;padding:24px;display:grid;gap:10px;align-content:start}
 .person:nth-child(2){border-top-color:var(--cyan)}
 .person:nth-child(3){border-top-color:var(--lys)}
+.person:nth-child(4){border-top-color:var(--azure)}
 .person .avatar{width:120px;height:120px;border-radius:50%;object-fit:cover;border:4px solid var(--surface);box-shadow:0 0 0 3px var(--accent-2),0 8px 20px rgba(11,31,58,.18);margin-bottom:6px}
 .person:nth-child(2) .avatar{box-shadow:0 0 0 3px var(--cyan),0 8px 20px rgba(11,31,58,.18)}
 .person:nth-child(3) .avatar{box-shadow:0 0 0 3px var(--lys),0 8px 20px rgba(11,31,58,.18)}
+.person:nth-child(4) .avatar{box-shadow:0 0 0 3px var(--azure),0 8px 20px rgba(11,31,58,.18)}
 .person p{color:var(--muted)}
 .person a{font-weight:600;text-decoration:none}
 .person a:hover{text-decoration:underline}
-@media (max-width:900px){.team{grid-template-columns:1fr}}
+@media (max-width:1100px){.team{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:600px){.team{grid-template-columns:1fr}}
 
 /* Participer */
 .join{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
